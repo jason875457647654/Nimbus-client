@@ -1,0 +1,214 @@
+.root {
+    -fx-nimbus-bg: #15171c;
+    -fx-nimbus-bg-elevated: #1b1e25;
+    -fx-nimbus-bg-card: #20232c;
+    -fx-nimbus-accent: #6c8dff;
+    -fx-nimbus-accent-dim: #3d4e8f;
+    -fx-nimbus-text: #e7e9ee;
+    -fx-nimbus-text-dim: #9aa0ad;
+    -fx-nimbus-border: #2a2e38;
+    -fx-nimbus-danger: #e5534b;
+    -fx-nimbus-success: #3fb950;
+
+    -fx-font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: -fx-nimbus-bg;
+    -fx-text-fill: -fx-nimbus-text;
+}
+
+.app-root {
+    -fx-background-color: -fx-nimbus-bg;
+    -fx-background-radius: 10;
+    -fx-border-color: -fx-nimbus-border;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+}
+
+.title-bar {
+    -fx-background-color: -fx-nimbus-bg-elevated;
+    -fx-background-radius: 10 10 0 0;
+    -fx-padding: 0 8 0 14;
+    -fx-min-height: 38;
+    -fx-max-height: 38;
+}
+
+.title-bar-label {
+    -fx-text-fill: -fx-nimbus-text-dim;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.window-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-nimbus-text-dim;
+    -fx-min-width: 36;
+    -fx-min-height: 38;
+    -fx-max-height: 38;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.window-button:hover {
+    -fx-background-color: #2a2e38;
+}
+
+.window-button.close-button:hover {
+    -fx-background-color: -fx-nimbus-danger;
+    -fx-text-fill: white;
+}
+
+.sidebar {
+    -fx-background-color: -fx-nimbus-bg-elevated;
+    -fx-padding: 16 10 16 10;
+    -fx-min-width: 190;
+    -fx-max-width: 190;
+}
+
+.sidebar-brand {
+    -fx-text-fill: -fx-nimbus-text;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 8 20 8;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-nimbus-text-dim;
+    -fx-font-size: 13px;
+    -fx-alignment: center-left;
+    -fx-padding: 10 12 10 12;
+    -fx-background-radius: 8;
+    -fx-max-width: infinity;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: #262a34;
+    -fx-text-fill: -fx-nimbus-text;
+}
+
+.nav-button.selected {
+    -fx-background-color: -fx-nimbus-accent-dim;
+    -fx-text-fill: white;
+}
+
+.content-area {
+    -fx-background-color: -fx-nimbus-bg;
+    -fx-padding: 26;
+}
+
+.page-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-nimbus-text;
+}
+
+.page-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: -fx-nimbus-text-dim;
+}
+
+.card {
+    -fx-background-color: -fx-nimbus-bg-card;
+    -fx-background-radius: 10;
+    -fx-border-color: -fx-nimbus-border;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+}
+
+.button-primary {
+    -fx-background-color: -fx-nimbus-accent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 22 10 22;
+    -fx-cursor: hand;
+}
+
+.button-primary:hover {
+    -fx-background-color: #7e9bff;
+}
+
+.button-primary:disabled {
+    -fx-opacity: 0.55;
+}
+
+.button-secondary {
+    -fx-background-color: #2a2e38;
+    -fx-text-fill: -fx-nimbus-text;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #343946;
+}
+
+.button-danger {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-nimbus-danger;
+    -fx-border-color: -fx-nimbus-danger;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+}
+
+.button-danger:hover {
+    -fx-background-color: -fx-nimbus-danger;
+    -fx-text-fill: white;
+}
+
+.field-label {
+    -fx-text-fill: -fx-nimbus-text-dim;
+    -fx-font-size: 12px;
+}
+
+.text-field, .text-area, .combo-box, .password-field {
+    -fx-background-color: -fx-nimbus-bg;
+    -fx-text-fill: -fx-nimbus-text;
+    -fx-background-radius: 6;
+    -fx-border-color: -fx-nimbus-border;
+    -fx-border-radius: 6;
+    -fx-prompt-text-fill: #5b616e;
+}
+
+.list-view {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.list-cell {
+    -fx-background-color: -fx-nimbus-bg-card;
+    -fx-text-fill: -fx-nimbus-text;
+    -fx-padding: 10;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: -fx-nimbus-accent-dim;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #262a34;
+}
+
+.status-pill {
+    -fx-background-radius: 20;
+    -fx-padding: 4 10 4 10;
+    -fx-font-size: 11px;
+}
+
+.status-pill.ok {
+    -fx-background-color: rgba(63,185,80,0.18);
+    -fx-text-fill: -fx-nimbus-success;
+}
+
+.status-pill.warn {
+    -fx-background-color: rgba(229,83,75,0.18);
+    -fx-text-fill: -fx-nimbus-danger;
+}
+
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}

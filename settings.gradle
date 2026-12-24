@@ -1,0 +1,9 @@
+rootProject.name = 'nimbus-client'
+
+include 'common'
+include 'mod'
+include 'launcher'
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+}

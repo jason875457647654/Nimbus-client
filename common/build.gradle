@@ -1,0 +1,12 @@
+// Shared data models and small utilities used by both the launcher and the
+// in-game mod (modpack manifest format, JSON helpers). Deliberately has no
+// Minecraft or JavaFX dependency so both sides can depend on it cleanly.
+
+dependencies {
+    implementation "com.google.code.gson:gson:${rootProject.ext.has('gson_version') ? gson_version : '2.11.0'}"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}

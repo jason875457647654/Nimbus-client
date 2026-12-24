@@ -1,0 +1,21 @@
+// Root build file. Each subproject (common, mod, launcher) applies its own
+// plugins and dependencies in its own build.gradle - this file only holds
+// conventions shared by all of them.
+
+subprojects {
+    apply plugin: 'java'
+
+    group = rootProject.maven_group
+
+    java {
+        withSourcesJar()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+    }
+
+    repositories {
+        mavenCentral()
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "nimbusclient",
+  "version": "${version}",
+  "name": "Nimbus Client",
+  "description": "An in-game HUD, PvP, visual and quality-of-life module suite for Fabric, managed by the Nimbus launcher.",
+  "authors": ["Nimbus Client contributors"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/nimbusclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nimbusclient.mod.NimbusClientMod"
+    ]
+  },
+  "mixins": [
+    "nimbusclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

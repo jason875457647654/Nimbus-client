@@ -1,0 +1,11 @@
+{
+  "category.nimbusclient.binds": "Nimbus Client",
+  "key.nimbusclient.open_gui": "Open Nimbus ClickGUI",
+  "key.nimbusclient.stopwatch_toggle": "Toggle Stopwatch",
+  "key.nimbusclient.cycle_perspective": "Cycle Perspective",
+  "key.nimbusclient.zoom": "Zoom (hold)",
+  "key.nimbusclient.toggle_sprint": "Toggle Sprint",
+  "key.nimbusclient.toggle_sneak": "Toggle Sneak",
+  "key.nimbusclient.inventory_report": "Inventory Report",
+  "key.nimbusclient.open_screenshots_folder": "Open Screenshots Folder"
+}
